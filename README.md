@@ -1,6 +1,6 @@
 # Limiter
 
-Limiter is a that implements **token bucket rate limiting** using Redis. Requests are tracked per client IP address, and clients that exceed the limit receive a `429 Too Many Requests` response.
+Limiter is a service that implements **token bucket rate limiting** using Redis. Requests are tracked per client IP address, and clients that exceed the limit receive a `429 Too Many Requests` response.
 
 ## How It Works
 
